@@ -1,0 +1,10 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "page": "https://ravyarhasan2-maker.github.io/postsaz/",
+  "windows": "https://github.com/ravyarhasan2-maker/postsaz/releases/latest/download/Postsaz-Windows.exe",
+  "android": "https://github.com/ravyarhasan2-maker/postsaz/releases/latest/download/Postsaz-Android.apk",
+  "notes": {
+    "ckb": "قاڵبی 3Dـی نوێ، کەرەستەی 3D، لابردنی باکگراوند و پاشەکەوتکردنی هەموو قەبارەکان پێکەوە."
+  }
+}
